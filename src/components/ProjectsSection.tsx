@@ -32,12 +32,12 @@ export function ProjectsSection() {
 
   return (
     <section id="projects" className="pt-14 sm:pt-16">
-      <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-        <div>
+      <div className="mb-6 flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
+        <div className="shrink-0">
           <p className="font-mono text-xs font-semibold tracking-wider text-accent">
             02 / SELECTED PROJECTS
           </p>
-          <h2 className="mt-1.5 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+          <h2 className="mt-1.5 whitespace-nowrap font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">
             Built &amp; Shipped
           </h2>
         </div>
@@ -46,7 +46,7 @@ export function ProjectsSection() {
         <div
           role="tablist"
           aria-label="Filter projects by category"
-          className="inline-flex flex-wrap gap-1 rounded-lg border border-hairline bg-surface p-1 shadow-[0_1px_4px_rgba(0,31,63,0.03)]"
+          className="inline-flex w-fit max-w-full flex-wrap items-center gap-1 rounded-lg border border-hairline bg-surface p-1 shadow-[0_1px_4px_rgba(0,31,63,0.03)]"
         >
           {PROJECT_CATEGORIES.map((category) => {
             const isActive = activeCategory === category;
@@ -57,7 +57,7 @@ export function ProjectsSection() {
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => setActiveCategory(category)}
-                className={`relative rounded-md px-3 py-1.5 text-xs font-semibold transition-colors ${
+                className={`relative whitespace-nowrap rounded-md px-2.5 py-1.5 text-xs font-semibold transition-colors sm:px-3 ${
                   isActive
                     ? "text-white dark:text-[#001F3F]"
                     : "text-ink-secondary hover:text-ink"

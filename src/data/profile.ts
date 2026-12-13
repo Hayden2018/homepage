@@ -42,7 +42,7 @@ export const NAV_SECTIONS: NavSection[] = [
 
 export const PROFILE = {
   name: "Hayden Chiu",
-  headline: "Senior Full-Stack & Applied AI Software Engineer",
+  headline: "Full-Stack & Applied AI Software Engineer",
   location: "Hong Kong",
   domain: "https://www.hayden.life",
   email: "yikhei123@gmail.com",

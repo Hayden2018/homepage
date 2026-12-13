@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  title: "Hayden Chiu — Senior Full-Stack & Applied AI Software Engineer",
+  title: "Hayden Chiu — Full-Stack & Applied AI Software Engineer",
   description:
-    "Personal portfolio of Hayden Chiu, Senior Full-Stack & Applied AI Software Engineer in Hong Kong. Experience at Robert Bosch, YOHO Hong Kong, and Deloitte Digital. MSc in Big Data Technology & BSc in Computer Science, HKUST.",
+    "Personal portfolio of Hayden Chiu, Full-Stack & Applied AI Software Engineer in Hong Kong. Experience at Robert Bosch, YOHO Hong Kong, and Deloitte Digital. MSc in Big Data Technology & BSc in Computer Science, HKUST.",
   keywords: [
     "Hayden Chiu",
     "Senior Software Engineer",
@@ -39,7 +39,6 @@ export const metadata: Metadata = {
     "MCP Apps",
     "Next.js",
     "TypeScript",
-    "FastAPI",
     "Hong Kong",
     "HKUST",
   ],
@@ -59,7 +58,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.hayden.life",
     siteName: "Hayden Chiu",
-    title: "Hayden Chiu — Senior Full-Stack & Applied AI Software Engineer",
+    title: "Hayden Chiu — Full-Stack & Applied AI Software Engineer",
     description:
       "5+ years building full-stack web systems and practical applied AI / MCP integrations in Hong Kong. Robert Bosch · YOHO HK · Deloitte Digital · HKUST.",
     images: [
@@ -67,15 +66,15 @@ export const metadata: Metadata = {
         url: "/images/og-banner.jpg",
         width: 1200,
         height: 630,
-        alt: "Hayden Chiu — Senior Full-Stack & Applied AI Software Engineer",
+        alt: "Hayden Chiu — Full-Stack & Applied AI Software Engineer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hayden Chiu — Senior Full-Stack & Applied AI Software Engineer",
+    title: "Hayden Chiu — Full-Stack & Applied AI Software Engineer",
     description:
-      "Senior Full-Stack & Applied AI Software Engineer in Hong Kong. MSc in Big Data Technology & BSc in Computer Science, HKUST.",
+      "Full-Stack & Applied AI Software Engineer in Hong Kong. MSc in Big Data Technology & BSc in Computer Science, HKUST.",
     images: ["/images/og-banner.jpg"],
   },
   icons: {
@@ -109,7 +108,7 @@ const PERSON_JSON_LD = {
   name: "Hayden Chiu",
   url: "https://www.hayden.life",
   image: "https://www.hayden.life/images/portrait.jpg",
-  jobTitle: "Senior Full-Stack & Applied AI Software Engineer",
+  jobTitle: "Full-Stack & Applied AI Software Engineer",
   worksFor: {
     "@type": "Organization",
     name: "Robert Bosch",

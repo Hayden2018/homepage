@@ -44,7 +44,7 @@ export function ContactFooter() {
             Let&apos;s build something practical together.
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-ink-secondary sm:text-base">
-            Based in Hong Kong and open to Senior Full-Stack &amp; Applied AI
+            Based in Hong Kong and open to Full-Stack &amp; Applied AI
             Software Engineer opportunities. Feel free to reach out directly by
             email or connect on LinkedIn and GitHub.
           </p>
