@@ -16,8 +16,8 @@ export function SkillsMatrix() {
 
   return (
     <section id="skills" className="pt-14 sm:pt-16">
-      <div className="mb-7 flex flex-col gap-1.5 sm:flex-row sm:items-end sm:justify-between">
-        <div>
+      <div className="mb-7 flex flex-col gap-2 xl:flex-row xl:items-end xl:justify-between xl:gap-6">
+        <div className="shrink-0">
           <p className="font-mono text-xs font-semibold tracking-wider text-accent">
             03 / TECHNICAL SKILLS
           </p>
