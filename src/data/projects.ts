@@ -227,18 +227,18 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: "dsh-plugins",
-    title: "dsh-plugins",
-    tagline: "Custom MCP servers & agentic tooling plugins for local engineering workflows.",
+    title: "DSH Plugins",
+    tagline: "Personal collections of plugins for DeepSeek Harness (DSH).",
     summary:
-      "A modular suite of Model Context Protocol (MCP) tools designed to give AI coding agents persistent structured memory and reliable browser automation.",
+      "A suite of seven DeepSeek Harness (DSH) plugins designed to give AI agents persistent structured memory and reliable browser automation. As well as other practical utility functions on the harness itself.",
     categories: ["Full-Stack & AI"],
-    statusBadge: "MCP Tooling",
+    statusBadge: "Agent Tooling",
     highlights: [
-      "Shared SQLite Knowledge Graph MCP server with an interactive Cytoscape.js graph viewer.",
+      "Knowledge graph tools with an interactive Cytoscape.js graph viewer backend by SQLite.",
       "Playwright browser automation plugin with compact ARIA snapshot targeting and session hygiene.",
-      "Designed for clean, token-efficient agent integration across local development workflows.",
+      "Designed for clean, token-efficient agent integration for local agentic workflows.",
     ],
-    tech: ["TypeScript", "MCP", "SQLite", "Cytoscape.js", "Playwright"],
+    tech: ["TypeScript", "Deep", "SQLite", "Cytoscape.js", "Playwright"],
     links: [
       {
         label: "GitHub",
